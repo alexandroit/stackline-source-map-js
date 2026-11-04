@@ -1,7 +1,6 @@
-var BannerPlugin = require("webpack/lib/BannerPlugin");
+var BannerPlugin = require("webpack").BannerPlugin;
 var fs = require("fs");
 var path = require("path");
-var webpack = require("webpack");
 
 var distDir = path.join(__dirname, "dist");
 
@@ -26,7 +25,7 @@ module.exports = [
       library: "sourceMap",
       libraryTarget: "umd",
     },
-    devtool: "#inline-source-map"
+    devtool: "inline-source-map"
   },
 
   // Minified build.
@@ -38,12 +37,8 @@ module.exports = [
       library: "sourceMap",
       libraryTarget: "umd",
     },
-    plugins: [
-      new webpack.optimize.UglifyJsPlugin({
-        sourceMap: true
-      })
-    ],
-    devtool: "#source-map"
+    mode: "production",
+    devtool: "source-map"
   }
 ];
 
@@ -77,8 +72,15 @@ testFiles.forEach(function (file) {
       library: "SOURCE_MAP_TEST_MODULE"
     },
     plugins: [
-      new BannerPlugin(run_test.toString() + "\n\n", { raw: true })
+      new BannerPlugin({ banner: run_test.toString() + "\n\n", raw: true })
     ],
-    devtool: "#inline-source-map"
+    devtool: "inline-source-map"
   });
+});
+
+// Preserve the unminified bundles and browser globals under Webpack 5.
+module.exports.forEach(function (config) {
+  config.mode = config.mode || "development";
+  config.output.globalObject = "this";
+  config.resolve = { fallback: { assert: require.resolve("assert/") } };
 });
