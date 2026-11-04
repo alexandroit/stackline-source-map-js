@@ -8,7 +8,8 @@
   "overlays": {
     "lib/source-map-consumer.js": "lib/source-map-consumer.js",
     "lib/source-node.js": "lib/source-node.js",
-    "lib/util.js": "lib/util.js"
+    "lib/util.js": "lib/util.js",
+    "README.md": "README.md"
   },
   "tests": [
     "npm ci --ignore-scripts",

@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/source-map-js/)** | **[npm](https://www.npmjs.com/package/@stackline/source-map-js)** | **[Issues](https://github.com/alexandroit/stackline-source-map-js/issues)** | **[Repository](https://github.com/alexandroit/stackline-source-map-js)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.4`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/source-map-js@1.0.2` |
+| Package | `@stackline/source-map-js@1.0.4` |
 | API target | `source-map-js@1.2.1` |
 | Supported Node.js | `>=0.10.0` |
 | License | `BSD-3-Clause` |
@@ -861,3 +861,7 @@ Original copyright, license notices and contributor acknowledgements remain part
 - [Maintainer LinkedIn](https://www.linkedin.com/in/aleinfo/)
 
 Use this repository's issue tracker for reproducible bugs and feature requests. Join r/Stackline for examples, usage questions and release discussions.
+
+## Upstream documentation
+
+The original upstream README is preserved in [README.upstream.md](README.upstream.md).
