@@ -1,7 +1,7 @@
 {
   "name": "@stackline/source-map-js",
   "description": "Generates and consumes source maps",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "homepage": "https://alexandro.net/docs/vanilla/source-map-js/",
   "author": "Valentin 7rulnik Semirulnik <v7rulnik@gmail.com>",
   "contributors": [
@@ -63,12 +63,10 @@
     "toc": "doctoc --title '## Table of Contents' README.md && doctoc --title '## Table of Contents' CONTRIBUTING.md"
   },
   "devDependencies": {
-    "clean-publish": "^3.1.0",
-    "doctoc": "^0.15.0",
-    "webpack": "^1.12.0"
-  },
-  "clean-publish": {
-    "cleanDocs": true
+    "doctoc": "2.5.0",
+    "webpack": "5.112.2",
+    "webpack-cli": "7.3.1",
+    "assert": "2.1.0"
   },
   "typings": "source-map.d.ts",
   "bugs": {

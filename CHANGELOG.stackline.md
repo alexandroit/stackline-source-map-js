@@ -1,5 +1,10 @@
 # Stackline changelog
 
+## 1.0.3
+
+- Replace Webpack 1 with Webpack 5, update documentation tooling, and remove the unused local publishing helper. Preserve the existing runtime security patches and all regression tests.
+- Publish accurate development dependency metadata and use patched Node.js 24.22.2 in CI.
+
 ## 1.0.0
 
 - Adopt maintenance from `source-map-js@1.2.1` with preserved source history and license.
