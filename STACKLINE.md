@@ -5,8 +5,8 @@ Independent Stackline maintenance of `source-map-js@1.2.1`. Original authors, li
 ## Install and migrate
 
 ```sh
-npm install @stackline/source-map-js@1.0.5
-npm install source-map-js@npm:@stackline/source-map-js@1.0.5
+npm install @stackline/source-map-js@1.0.6
+npm install source-map-js@npm:@stackline/source-map-js@1.0.6
 ```
 
 The second form retains the historical dependency key and imports. The release version is independent from the upstream API version. Embedded upstream version strings stay unchanged unless a documented source rebuild requires otherwise.
